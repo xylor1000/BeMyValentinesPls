@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#ffd7e2" />
+  <title>Valentine Proposal</title>
+  <link rel="preload" href="styles.css" as="style" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Floating hearts live behind everything (created by JS) -->
+  <div id="hearts" aria-hidden="true"></div>
+
+  <!-- Confetti canvas is only used after YES. It's pointer-events:none so it won't block clicks. -->
+  <canvas id="confetti" aria-hidden="true"></canvas>
+
+  <main class="page">
+    <header class="hero" id="top">
+      <div class="hero__card reveal">
+        <p class="badge">Plot twist: we’ve been together for a year and I’m still nervous</p>
+        <h1 class="hero__title">So… I Was Wondering If You’re Busy on February 14 👀</h1>
+        <p class="hero__subtitle">Yes, I’m asking again. Consider it a yearly subscription renewal.</p>
+
+        <div class="hero__cta">
+          <a class="btn btn--primary" href="#final">Skip to the dramatic ending</a>
+          <a class="btn btn--ghost" href="#reasons">Show me the evidence</a>
+        </div>
+
+        <p class="hero__fineprint">Scroll slowly. The feelings load progressively.</p>
+      </div>
+    </header>
+
+    <section class="section" id="reasons" aria-label="Reasons section">
+      <div class="section__inner">
+        <div class="section__header reveal">
+          <h2>Reasons This Is Obviously a Great Idea</h2>
+          <p>Not to pressure you, but I did make a list. Like a responsible adult. Kind of.</p>
+        </div>
+
+        <div class="cards">
+          <article class="card reveal">
+            <h3>Fries Agreement</h3>
+            <p>I promise not to steal all your fries <span class="muted">(lying optional)</span>.</p>
+          </article>
+          <article class="card reveal">
+            <h3>Power Couple Energy</h3>
+            <p>We would look extremely powerful together. Like… main-character levels.</p>
+          </article>
+          <article class="card reveal">
+            <h3>Stats Don’t Lie</h3>
+            <p>Statistically, this would be a great decision. I ran the numbers. Trust me.</p>
+          </article>
+          <article class="card reveal">
+            <h3>Free Laughs</h3>
+            <p>I will provide premium jokes with occasional accidental sincerity.</p>
+          </article>
+          <article class="card reveal">
+            <h3>Playlist Perks</h3>
+            <p>You get access to my top-tier romantic playlist <span class="muted">(90% bops, 10% embarrassment)</span>.</p>
+          </article>
+          <article class="card reveal">
+            <h3>Mutual Appreciation</h3>
+            <p>I will hype you up unreasonably. Publicly. With receipts.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--formal" id="serious" aria-label="Fake serious section">
+      <div class="section__inner">
+        <div class="section__header reveal">
+          <h2>Fake Serious Report</h2>
+          <p class="mono">After extensive research and emotional calculations…</p>
+        </div>
+
+        <div class="formal reveal">
+          <p><span class="formal__label">Findings:</span> Your smile is suspiciously effective.</p>
+          <p><span class="formal__label">Methodology:</span> Overthinking, light stalking of your vibe (respectfully), and questionable math.</p>
+          <p><span class="formal__label">Conclusion:</span> I still like you. Like… for real. One year in and you somehow keep getting cooler.</p>
+          <p class="formal__closing">So yes, I’m joking around. But the part where I’m into you? That’s not a joke.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--final" id="final" aria-label="Final question section">
+      <div class="section__inner">
+        <div class="final reveal">
+          <h2 class="final__title">Will you be my Valentine?</h2>
+          <p class="final__subtitle">Yes, again. Because you’ve been my girlfriend for one whole year and I’d still pick you.</p>
+
+          <div class="final__buttons" id="finalButtons">
+            <button class="btn btn--yes" id="yesBtn" type="button">YES ❤️</button>
+            <button class="btn btn--no" id="noBtn" type="button">NO 💔</button>
+          </div>
+
+          <div class="result" id="result" hidden>
+            <p class="result__headline">Congrats, you just made my day 1000% better ❤️</p>
+            <p class="result__sub">Happy one-year-and-still-obsessed anniversary. I owe you fries. And a date. Probably both.</p>
+            <a class="btn btn--primary" href="#top" id="againLink">Rewind and relive the chaos</a>
+          </div>
+
+          <p class="tiny">Tip: If you try to click NO… it might develop free will.</p>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p>Made with questionable confidence and genuine affection.</p>
+    </footer>
+  </main>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
